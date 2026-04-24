@@ -21,7 +21,8 @@ This Advertising_Pornography readme.txt file was generated on 2026-02-09 by Sara
 
 1\. Licenses/restrictions placed on the data: CC BY 4.0
 
-2\. Links to other publicly accessible locations of the data: https://github.com/sarahebull/advertising_pornography_1822_to_1870
+2\. Links to other publicly accessible locations of the data: 
+https://datacommons.princeton.edu/discovery/catalog/doi-10-34770-9xd0-3p75
 
 3\. Data source:
 
